@@ -1,0 +1,30 @@
+SỔ TAY AI VĂN PHÒNG
+60 prompt và 11 bộ Skill, dành cho người làm công việc văn phòng.
+
+MỞ WEBSITE
+Giải nén toàn bộ gói rồi mở index.html bằng Chrome hoặc Edge. Không cần cài đặt, máy chủ hay khóa API. Để đưa lên dịch vụ lưu trang tĩnh, đặt index.html và các thư mục cùng cấp tại thư mục công khai. Giữ nguyên cấu trúc tệp.
+
+ĐỊNH DẠNG TỆP
+Trong Bộ Skill, chọn một kỹ năng, chọn Định dạng tệp rồi Sao chép chỉ dẫn. Mặc định AI nhận diện theo yêu cầu. Chọn Word hoặc Excel để sao chép quy cách chi tiết. Khi dùng mẫu đã được duyệt, chọn Giữ định dạng tệp mẫu và đính kèm bản sao trống được phép dùng trong ứng dụng AI. Website không trực tiếp xử lý hồ sơ. Bản ZIP luôn chứa đầy đủ hướng dẫn và bài thử. Chọn Hướng dẫn sử dụng để xem căn cứ và cách áp dụng.
+Thử tạo phiếu với tên việc dài. Xem hàng tiêu đề, cột nội dung và chỗ ký. Với Excel, thử mã 0012 và một dòng thiếu giá, lấy ví dụ trong tệp thử của bộ Excel. Kiểm tra ô còn trống và kết quả phép tính sau khi đổi số lượng.
+ 
+GỢI Ý DẠY THỬ
+1. Tìm “hợp đồng”. Chọn Đối chiếu báo giá và hợp đồng → Dùng mẫu → Điền ví dụ.
+2. Sao chép prompt, dán vào ChatGPT, Claude hoặc Gemini. Kiểm tra xem AI có phát hiện điều kiện thuế và mốc bắt đầu tính ngày giao hàng khác nhau hay không.
+3. Bật bộ lọc Buổi 3. Tìm “tỷ lệ chốt đơn”. Cửa hàng Đông có 30%, Tây 50%. So sánh tỷ lệ và số đơn để thấy hai kết luận khác nhau.
+4. Mở Bộ Skill, chọn Lập kế hoạch và báo cáo tiến độ. Sao chép chỉ dẫn vào một cuộc trò chuyện mới. Gửi riêng dữ liệu tuần. Thử bỏ tổng số việc và xem trợ lý có hỏi lại không.
+Các ví dụ trong thư viện đều là dữ liệu minh họa. Số slide tương ứng bài liên quan trong bộ văn phòng, không có liên kết tới tài liệu riêng tư.
+
+CHỈNH SỬA
+index.html là khung trang. style.css định dạng giao diện. hoc-lieu.js chứa GROUPS và PROMPTS. dinh-dang.js chứa quy tắc Word, Excel và nguồn đối chiếu. app.js quản lý tìm kiếm, hiển thị, sao chép, tải xuống và đánh dấu. Thư mục media chứa minh họa, biểu tượng và font Inter kèm giấy phép. Thư mục skills chứa từng ZIP và gói tổng.
+Để thêm prompt, sao chép một đối tượng trong PROMPTS, chọn id duy nhất, giữ cat hợp lệ. Trường fields gồm các cặp tên ô và giá trị mẫu. refs dạng 2.18 chỉ buổi 2, slide 18. Dùng chuỗi 0 cho nội dung mở rộng. Tên công cụ nằm trong suggestions của app.js. Lưu UTF-8 và tải lại trang.
+Các tệp ZIP là bản tĩnh. Khi đổi nội dung Skill, đồng thời chỉnh SKILL.md trong thư mục cùng tên, tài liệu references và thay bản ZIP tương ứng trong gói tổng. Mỗi ZIP con giữ nguyên thư mục gốc có tên trùng với name trong SKILL.md.
+
+DỮ LIỆU VÀ PHẠM VI SỬ DỤNG
+Website hoạt động tại máy, không gửi nội dung sang dịch vụ AI. Chỉ mở công cụ bên ngoài khi người dùng chọn liên kết. Cần Internet để dùng AI trực tuyến. Danh sách đã lưu chỉ gồm mã mẫu trong trình duyệt, có thể mất khi đổi máy, đổi đường dẫn tệp, dùng cửa sổ riêng tư hoặc xóa dữ liệu trình duyệt. Nếu quyền sao chép bị chặn, chọn nội dung và dùng Ctrl+C.
+Không nhập hồ sơ riêng tư, dữ liệu mật hoặc nội dung chưa được phép. Kiểm tra bản gốc và người có thẩm quyền trước khi dùng. Gói Skill là tài liệu tự biên soạn, không phải gói do nhà cung cấp AI phát hành.
+
+THAM KHẢO
+https://agentskills.io/specification
+https://support.claude.com/en/articles/12512180-use-skills-in-claude
+https://help.openai.com/en/articles/10169521-projects-in-chatgpt
