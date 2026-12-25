@@ -1,46 +1,30 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<title>Sổ tay AI văn phòng · Thư viện prompt và Skill</title>
-<meta name="description" content="Chọn công việc, nhập dữ liệu mẫu và sao chép prompt dùng trong ChatGPT, Claude, Gemini hoặc công cụ quen thuộc của bạn.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sổ tay AI văn phòng</title>
+<meta name="description" content="Chọn công việc, điền thông tin để có prompt hoàn chỉnh và tải Skill đi kèm.">
 <link rel="icon" href="media/so-tay.svg">
 <link rel="stylesheet" href="style.css">
-<script src="hoc-lieu.js" defer></script><script src="dinh-dang.js" defer></script><script src="app.js" defer></script>
+<script src="hoc-lieu.js" defer></script>
+<script src="app.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#library">Đến kho học liệu</a>
-<header><div class="shell top">
-<a href="#prompt" class="brand" data-page="prompt"><img width="40" height="40" alt="" src="media/so-tay.svg"><span>Sổ tay <b>AI</b></span></a>
-<nav aria-label="Điều hướng"><a href="#prompt" data-page="prompt"><i data-i="books"></i>Thư viện prompt</a><a href="#skill" data-page="skill"><i data-i="package"></i>Bộ Skill</a><a href="#saved" data-page="saved"><i data-i="bookmark"></i>Đã lưu<span id="savedCount" hidden></span></a></nav>
-<button class="help" id="help"><i data-i="help"></i>Hướng dẫn</button>
-</div></header>
+<header class="shell"><a href="#" class="brand"><img src="media/so-tay.svg" width="36" height="36" alt="">Sổ tay AI văn phòng</a></header>
 <main class="shell">
-<section class="hero"><div class="intro">
-<h1>Thư viện AI văn phòng</h1>
-<p id="subtitle">Tìm prompt và bộ Skill phù hợp với công việc của bạn.</p>
-<div class="search"><i data-i="search"></i><input id="search" type="search" autocomplete="off" placeholder="Tìm theo công việc, từ khóa hoặc công cụ..." aria-label="Tìm học liệu"><button id="clear" aria-label="Xóa từ khóa" hidden><i data-i="x"></i></button><kbd>/</kbd></div>
-</div>
-<img class="hero-img" alt="" src="media/van-phong.webp" width="1805" height="804"></section>
-<div class="library" id="library">
-<aside><h2>Nhóm công việc</h2><div id="categories"></div></aside>
-<section id="workspace" aria-labelledby="heading">
-  <div class="tools">
-    <h2><span id="heading">Tất cả prompt</span> <span id="count" aria-live="polite"></span></h2>
-    <div class="toolbuttons">
-      <button id="filters" class="borderbtn" aria-label="Bộ lọc"><i data-i="filter"></i><span>Bộ lọc</span><span id="activeFilters" hidden></span></button>
-      <div class="viewbuttons"><button data-view="grid" aria-label="Dạng lưới" title="Dạng lưới"><i data-i="grid"></i></button><button data-view="list" aria-label="Dạng danh sách" title="Dạng danh sách"><i data-i="list"></i></button></div>
+  <section id="home">
+    <div class="hero">
+      <h1>Bạn muốn nhờ AI làm việc gì?</h1>
+      <p>Chọn công việc và điền thông tin để có prompt hoàn chỉnh. Dùng cùng Skill đi kèm để AI viết đúng văn phong và định dạng.</p>
+      <div class="search"><span data-icon="search"></span><input id="search" type="search" autocomplete="off" placeholder="Ví dụ: biên bản họp" aria-label="Tìm công việc"></div>
     </div>
-  </div>
-  <div id="chips"></div>
-  <div id="skillBanner" hidden><p>Chọn công việc và định dạng Word hoặc Excel để sao chép chỉ dẫn. Gói ZIP có đủ quy cách và bài thử.</p><a class="soft" href="skills/bo-skill-van-phong.zip" download="bo-skill-van-phong.zip"><i data-i="download"></i>Tải trọn bộ</a></div>
-  <div id="grid"></div>
-  <div id="endlist"></div>
-</section></div>
-<noscript>Hãy bật JavaScript để tìm và sao chép các mẫu trong thư viện.</noscript>
+    <div id="groups" role="group" aria-label="Nhóm công việc"></div>
+    <div id="list" aria-live="polite"></div>
+  </section>
+  <section id="job" hidden></section>
 </main>
-<footer class="shell"><span>Sổ tay AI văn phòng</span><button data-action="privacy"><i data-i="shield"></i>Sử dụng dữ liệu an toàn</button></footer>
-<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
-<div role="status" id="status" hidden></div>
-</body></html>
+<footer class="shell"><a href="skills/bo-skill-van-phong.zip" download="bo-skill-van-phong.zip" data-skill="bo-skill-van-phong.zip">Tải trọn bộ 11 Skill</a></footer>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

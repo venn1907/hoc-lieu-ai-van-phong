@@ -1,0 +1,12 @@
+SỔ TAY AI VĂN PHÒNG
+
+Mở index.html bằng Chrome hoặc Edge. Nếu đưa lên hosting, tải lên toàn bộ thư mục và giữ nguyên cấu trúc.
+
+index.html     khung trang
+style.css      giao diện
+app.js         tìm kiếm, tạo prompt, sao chép
+hoc-lieu.js    nội dung 61 công việc và 11 Skill
+skills         các tệp Skill để tải xuống
+media          logo và phông chữ
+
+Muốn thêm công việc, sao chép một mục trong PROMPTS của hoc-lieu.js rồi đổi id, tiêu đề, các ô điền và nội dung prompt. Ghi attach nếu công việc nên có tệp đính kèm.
